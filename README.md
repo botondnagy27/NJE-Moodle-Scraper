@@ -108,3 +108,6 @@ A mentett token lejárt. A script ilyenkor magától új tokent kér a jelszavas
 ## Jogi megjegyzés
 
 Személyes használatra készült, a saját kurzusaid anyagainak mentéséhez. Tartsd be az egyetem szabályzatát, és a letöltött tananyagot ne terjeszd, mert a szerzői jog az oktatóké és az egyetemé.
+
+> [!NOTE]
+> Based on: https://github.com/zedsalim/moodle-scraper (THX!)
